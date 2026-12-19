@@ -150,7 +150,7 @@ CodeAlpha_CreditScoringModel-Advanced/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CodeAlpha_CreditScoringModel.git
+git clone https://github.com/Sakshii-04/CodeAlpha_CreditScoring.git
 ```
 
 ### Step 2: Navigate to the Project Folder
