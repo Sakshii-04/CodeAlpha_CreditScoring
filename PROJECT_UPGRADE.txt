@@ -1,0 +1,6 @@
+UPGRADE NOTES
+- Original project structure and reference artifacts retained.
+- app.py is now a runnable Streamlit dashboard with synthetic demo data.
+- src/advanced_credit.py contains the self-contained training, feature engineering, validation and scoring pipeline.
+- requirements.txt contains only runtime/test dependencies for this upgraded app.
+- Start with: python -m streamlit run app.py
